@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "使用托管OAuth集成WooCommerce REST API，可访问产品、订单、客户、优惠券、运费、税费、报表、webhooks、支付网关、店铺等。"
+}
